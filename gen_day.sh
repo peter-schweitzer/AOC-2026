@@ -17,6 +17,6 @@ touch input.txt
 touch 1.exs
 chmod +x 1.exs
 
-echo -e "#!/bin/elixir\n{:ok, text} = File.read(\"test.txt\")\n# {:ok, text} = File.read("input.txt")\n\n#" > 1.exs
+echo -e "#!/bin/elixir\n{:ok, text} = File.read(\"test.txt\")\n# {:ok, text} = File.read(\"input.txt\")\n\n#" > 1.exs
 
 cp 1.exs 2.exs
